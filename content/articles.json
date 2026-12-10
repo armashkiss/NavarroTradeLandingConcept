@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "first-jet-a1",
+    "image": "fuel-trading-hq.png",
+    "link": "almaty.html",
+    "ru": {
+      "category": "Поставки",
+      "title": "Первая в истории поставка Jet A-1 в Казахстан",
+      "summary": "Новый маршрут, международная кооперация и следующий шаг в развитии авиационного топливного рынка.",
+      "body": [
+        "Это демонстрационный текст новости о первой поставке Jet A-1 в Республику Казахстан. Заголовок показывает редакционную концепцию и не является подтверждением исторического первенства.",
+        "В финальной публикации здесь появятся дата поставки, маршрут, объём партии и подтверждённые участники проекта. Отдельный блок расскажет о контроле качества и логистическом сопровождении.",
+        "Комментарий команды и фотографии поставки дополнят материал после согласования."
+      ]
+    },
+    "en": {
+      "category": "Supply",
+      "title": "The first-ever Jet A-1 delivery to Kazakhstan",
+      "summary": "A new route, international cooperation and the next chapter for aviation fuel supply.",
+      "body": [
+        "This is a mock news article about a first Jet A-1 delivery to Kazakhstan. The headline illustrates an editorial concept and does not establish historical priority.",
+        "The final article will include a verified delivery date, route, cargo volume and project participants, with details of quality control and logistics.",
+        "Team comments and delivery photographs will be added after approval."
+      ]
+    }
+  },
+  {
+    "slug": "iata-visit",
+    "image": "iata-editorial.svg",
+    "link": "dostyk.html",
+    "ru": {
+      "category": "События",
+      "title": "Поездка на IATA: диалог с авиационной отраслью",
+      "summary": "Встречи с партнёрами, обмен опытом и обсуждение будущего авиационного топливообеспечения.",
+      "body": [
+        "Это макет новости о поездке представителей компании на мероприятие IATA. Участие, название мероприятия, место и даты пока не подтверждены в этом материале.",
+        "Будущая публикация расскажет о встречах с представителями авиационной отрасли, темах переговоров и возможных направлениях сотрудничества.",
+        "После поездки здесь можно разместить фотографии команды, цитаты участников и основные итоги встреч."
+      ]
+    },
+    "en": {
+      "category": "Events",
+      "title": "An IATA visit: dialogue with the aviation industry",
+      "summary": "Partner meetings, shared expertise and a conversation about the future of aviation fuel supply.",
+      "body": [
+        "This is a mock article about a company visit to an IATA event. Attendance, the event name, location and dates have not been confirmed here.",
+        "The final article will cover aviation industry meetings, discussion topics and potential areas of cooperation.",
+        "Team photographs, participant quotes and meeting highlights can be added following the visit."
+      ]
+    }
+  },
+  {
+    "slug": "group-ecosystem",
+    "image": "petropavlovsk-base.webp",
+    "link": "index.html#group",
+    "ru": {
+      "category": "Компании группы",
+      "title": "Пять компаний. Общая цепочка поставки.",
+      "summary": "Знакомство с компетенциями NAVARRO TRADE и сестринских компаний Sterling Energy Group.",
+      "body": [
+        "Sterling Energy Group объединяет компании с разной специализацией в топливном бизнесе. Каждая отвечает за свой участок цепочки.",
+        "NAVARRO TRADE — нефтетрейдинг и коммерческие поставки. Sterling Terminal Almaty — хранение нефтепродуктов и авиа-ГСМ. Dostyk Refinery — приграничная перевалка.",
+        "Jetway Logistics специализируется на железнодорожной логистике. Ion Energy развивает направление модульных умных АЗС.",
+        "Сочетание этих компетенций позволяет обсуждать с партнёрами всю цепочку: от коммерческих условий и маршрута до хранения и отпуска продукта. Состав участников и условия работы определяются для каждого проекта."
+      ]
+    },
+    "en": {
+      "category": "Group companies",
+      "title": "Five companies. A connected supply chain.",
+      "summary": "Meet NAVARRO TRADE and its sister companies within Sterling Energy Group.",
+      "body": [
+        "Sterling Energy Group brings together companies with distinct specialisms in the fuel business. Each contributes to a different part of the supply chain.",
+        "NAVARRO TRADE focuses on fuel trading and commercial supply. Sterling Terminal Almaty handles petroleum and aviation fuel storage. Dostyk Refinery provides border transshipment.",
+        "Jetway Logistics specialises in rail logistics. Ion Energy develops modular smart fuel stations.",
+        "Together, these capabilities support discussions covering commercial terms, routing, storage and dispatch. Participants and operating terms are determined for each project."
+      ]
+    }
+  }
+]
